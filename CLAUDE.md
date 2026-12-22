@@ -1,6 +1,6 @@
 # ai-streetraces
 
-Ad-hoc point-to-point street races: a driver sets a map waypoint, picks a buy-in, drivers nearby are invited, the first racer at the finish takes the pot. Depends on ai-core (money, characters, menu, input, notifications, radial and dispatch layers); no database, no NUI.
+Ad-hoc point-to-point street races: a driver sets a map waypoint, picks a buy-in, drivers nearby are invited, the first racer at the finish takes the pot. Depends on ai-core (money, characters, notifications, radial and dispatch layers) and ai-lib's UI (menu and input); no database, no NUI.
 
 ## Decisions
 
