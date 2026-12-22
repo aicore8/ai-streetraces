@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-streetraces/compare/v0.1.6...v0.1.7) (2026-12-22)
+
+
+### Documentation
+
+* menus, prompts and progress come from ai-lib ([398753c](https://github.com/aicore8/ai-streetraces/commit/398753cbf5f098b8dbe9e59de1e8d6aa39839268))
+
 ## [0.1.6](https://github.com/aicore8/ai-streetraces/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
